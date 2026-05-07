@@ -1,0 +1,15 @@
+services:
+  api:
+    build: ./api
+    env_file:
+      - .env.api
+    ports:
+      - 8000:8000
+  db:
+    image: "postgres:18"
+    env_file:
+      - .env.db
+
+networks:
+  raccoon-network:
+    driver: bridge

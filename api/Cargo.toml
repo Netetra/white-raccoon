@@ -1,0 +1,11 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.8"
+envy = "0.4.2"
+sea-orm = { version = "2.0.0-rc", features = ["sqlx-postgres", "runtime-tokio-rustls", "macros"] }
+serde = "1.0.228"
+tokio = { version = "1", features = ["macros", "rt", "rt-multi-thread", "signal"] }
